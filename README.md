@@ -59,12 +59,12 @@
 
 | Project | Description | Tech Stack | Links |
 | :--- | :--- | :--- | :--- |
-| **💼 Developer Portfolio** | Personal responsive portfolio highlighting projects, skills & resume. | `Tailwind CSS`, `JavaScript`, `HTML5` | [Live Demo](https://sutapaportfoliowebsite.netlify.app/) • [Code](https://github.com/sutapa97382/portfolio) |
+| **💼 Developer Portfolio** | Personal responsive portfolio highlighting projects, skills & resume. | `Tailwind CSS`, `JavaScript`, `HTML5` | [Live Demo](https://sutapaportfoliowebsite.netlify.app/) • [Code](https://github.com/sutapa97382/developer-portfolio) |
 | **🎮 Super Four Games** | Interactive gaming portal with responsive UI and dynamic controls. | `JavaScript`, `HTML5`, `CSS3` | [Live Site](https://superfourgames.com/) |
-| **📱 QR Code Generator** | Instant QR code generator for URLs and custom text via REST API. | `JavaScript`, `REST API`, `CSS3` | [Live Demo](https://qr-code-generator-sutapa.netlify.app/) • [Code](https://github.com/sutapa97382/Qr-code-Generator) |
-| **✅ Task Management (To-Do)** | Productivity app with custom state toggles and LocalStorage persistence. | `JavaScript`, `LocalStorage`, `CSS3` | [Live Demo](https://sutapa-todo-app.netlify.app/) • [Code](https://github.com/sutapa97382/to-do-list) |
-| **🧮 Glassmorphism Calculator** | Modern arithmetic calculator paired with an interactive monthly calendar. | `JavaScript`, `CSS3 Glassmorphism` | [Code](https://github.com/sutapa97382/calculator) |
-| **🌦️ Weather App** | Real-time weather forecasting app powered by OpenWeatherMap API. | `JavaScript`, `OpenWeather API` | [Code](https://github.com/sutapa97382/weather) |
+| **📱 QR Code Generator** | Instant QR code generator for URLs and custom text via REST API. | `JavaScript`, `REST API`, `CSS3` | [Live Demo](https://qr-code-generator-sutapa.netlify.app/) • [Code](https://github.com/sutapa97382/qr-code-generator) |
+| **✅ Task Management (To-Do)** | Productivity app with custom state toggles and LocalStorage persistence. | `JavaScript`, `LocalStorage`, `CSS3` | [Live Demo](https://sutapa-todo-app.netlify.app/) • [Code](https://github.com/sutapa97382/task-flow-todo-app) |
+| **🧮 Glassmorphism Calculator** | Modern arithmetic calculator paired with an interactive monthly calendar. | `JavaScript`, `CSS3 Glassmorphism` | [Code](https://github.com/sutapa97382/glassmorphism-calculator) |
+| **🌦️ Weather App** | Real-time weather forecasting app powered by OpenWeatherMap API. | `JavaScript`, `OpenWeather API` | [Code](https://github.com/sutapa97382/realtime-weather-app) |
 
 ---
 
